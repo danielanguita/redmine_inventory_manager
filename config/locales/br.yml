@@ -1,0 +1,81 @@
+pt-BR:
+  inventory: Inventário
+  reports: Relatórios
+  export: Exportar
+  field_identification: ID/CNPJ
+  field_name: Nome
+  field_address0: Endereço
+  field_address1: Complemento
+  field_city: Cidade
+  field_state: Estado
+  field_country: País
+  field_phone0: Telefone
+  field_phone1: 2º Telefone
+  field_fax: Fax
+  field_business: Ramo de atividade
+  field_email: E-mail
+  field_contact0: Contato
+  field_contact1: 2º Contato
+  field_inventory_category: Categoria
+  field_manufacturer: Fabricante/Filial
+  field_part_number: Produto (código)
+  field_inventory_part: Produto
+  field_inventory_providor: Fornecedor
+  field_quantity: Quantidade
+  field_squantity: Qtde
+  field_document: Documento
+  field_document_type: Tipo de Documento
+  field_location: Localização
+  field_user_from: Usuário
+  field_warehouse_from: Almoxarifado de origem
+  field_user_to: Usuário
+  field_warehouse_to: Entrada no Almoxarifado
+  field_serial_number: Número de série
+  inventory_stock: Estoque
+  inventory_movements: Movimentações
+  inventory_parts: Produtos
+  inventory_categories: Categorias
+  inventory_warehouses: Almoxarifados
+  inventory_providors: Fornecedores
+  inventory_manager: Inventário
+  Edit: Editar
+  Create: Criar
+  Delete: Excluir
+  Cancel: Cancelar
+  input_movements: Movimentação de entrada
+  output_movements: Movimentação de saída
+  User: Usuário
+  Project: Projeto
+  Providor: Fornecedor
+  Warehouse: Almoxarifado
+  Part: Produto
+  Category: Categoria
+  all_warehouses: Todos os Almoxarifados
+  delete_confirmation: Tem certeza de que deseja EXCLUIR o registro?
+  cant_delete_register: Você não pode excluir o registro. Provavelmente ele está relacionado a outro.
+  out_of_stock: Não há estoque suficiente para realizar a saída.
+  field_where: Onde está armazenado?
+  field_user_manager: Responsável pelo Almoxarifado
+  permission_denied: Você não tem permissão para fazer alterações nesse Almoxarifado.
+  field_short_part_number: Produto
+  From: De
+  To: Para
+  Date: Data
+  out_movement_list: Lista de saídas
+  in_movement_list: Lista de entradas
+  part_comes_from: Produto vem de
+  part_goes_to: Produto é entregue a
+  inputs: Entradas
+  outputs: Saídas
+  stock: Estoque
+  last_movement: Última movimentação
+  total: Total
+  inventory_value: Valor do estoque
+  invoice: Nota fiscal
+  proforma-invoice: Fatura pró-forma
+  waybill: Conhecimento de transporte
+  ticket: Chamado
+  active: Ativo
+  obsolet: Obsoleto
+  discontinued: Descontinuado
+  inventory_inputs_document_report: Entradas com documentos de compra
